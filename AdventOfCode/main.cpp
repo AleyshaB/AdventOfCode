@@ -1,7 +1,7 @@
-#include "Day7.h"
+#include "Day1.h"
 
 int main()  {
-	Day7 day;
+	Day1 day;
 	day.run();
 
 	return 0;
